@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: minicord_backend
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+
+server:
+  port: 8080
+
+
+logging:
+  file:
+    path: ./logs
+  level:
+    root: info
+    com.mwu.backend.controller: debug
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha

@@ -1,0 +1,44 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: minicord_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456789
+      MYSQL_DATABASE: minicord
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_minicord_data:/var/lib/mysql
+    restart: always
+
+  redis:
+    image: redis:latest
+    container_name: minicord_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+
+  minio:
+    image: minio/minio
+    container_name: minicord_minio
+    environment:
+      - MINIO_ROOT_USER=admin
+      - MINIO_ROOT_PASSWORD=123456789
+      - MINIO_DEFAULT_BUCKETS=minicord
+    volumes:
+      - minio_minicord_data:/data
+    ports:
+      - "9000:9000"
+      - "9001:9000"
+    command: server /data --console-address ":9001"
+    restart: unless-stopped
+
+
+volumes:
+  mysql_minicord_data:
+  redis_data:
+  minio_minicord_data:
+
+
