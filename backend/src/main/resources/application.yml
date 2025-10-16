@@ -11,7 +11,7 @@ spring:
 
 
 server:
-  port: 8080
+  port: 8090
 
 
 logging:
@@ -28,3 +28,6 @@ springdoc:
     path: /swagger-ui.html
     operationsSorter: method
     tagsSorter: alpha
+
+jwt:
+  secret: IfNB0ZsvWCv0N1lPaex3FjVCdsdf/4GxSx12O93cXN0=
