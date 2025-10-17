@@ -1,5 +1,6 @@
 package com.mwu.backend.config;
 
+import com.mwu.backend.security.JwtAuthenticationFilter;
 import com.mwu.backend.security.SecurityConstant;
 import jakarta.annotation.Resource;
 import lombok.RequiredArgsConstructor;
@@ -17,6 +18,7 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 import org.springframework.security.web.util.matcher.RequestMatcher;
 
 import static com.mwu.backend.security.SecurityConstant.ADMIN_URLS;
@@ -27,15 +29,9 @@ import static com.mwu.backend.security.SecurityConstant.PUBLIC_URLS;
 @RequiredArgsConstructor
 public class SecurityFilterChainConfig {
 
-//    @Autowired
-//    private AuthenticationProvider authenticationProvider;
-//    @Resource
-//    private AuthenticationProvider authenticationProvider;
 
     private final AuthenticationProvider authenticationProvider;
-//    public SecurityFilterChainConfig(AuthenticationProvider authenticationProvider) {
-//        this.authenticationProvider = authenticationProvider;
-//    }
+    private final JwtAuthenticationFilter jwtAuthenticationFilter;
 
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
@@ -52,6 +48,8 @@ public class SecurityFilterChainConfig {
                 .sessionManagement(session
                         ->session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authenticationProvider(authenticationProvider)
+                .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class)
+
         ;
 
         return http.build();

@@ -1,24 +1,26 @@
-2025-10-16T09:15:06.567+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 16776 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:15:06.570+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:15:06.604+02:00  INFO 16776 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:15:06.605+02:00  INFO 16776 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:15:07.373+02:00  INFO 16776 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:15:07.376+02:00  INFO 16776 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:15:07.392+02:00  INFO 16776 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:15:07.942+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
-2025-10-16T09:15:07.956+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:15:07.958+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:15:07.998+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:15:07.999+02:00  INFO 16776 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1394 ms
-2025-10-16T09:15:08.149+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:15:08.218+02:00  INFO 16776 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:15:08.249+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:15:08.483+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:15:08.509+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:15:08.663+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5fab9d98
-2025-10-16T09:15:08.664+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:15:08.713+02:00  WARN 16776 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:15:08.725+02:00  INFO 16776 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:41:07.671+02:00  INFO 19472 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-10-17T11:41:07.678+02:00  INFO 19472 --- [minicord_backend] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:41:26.681+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 7672 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:41:26.683+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:41:26.715+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-17T11:41:26.715+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-17T11:41:27.317+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:41:27.319+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:41:27.356+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 1 JPA repository interface.
+2025-10-17T11:41:27.876+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:41:27.887+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:41:27.887+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:41:27.921+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:41:27.921+02:00  INFO 7672 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1206 ms
+2025-10-17T11:41:28.011+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:41:28.043+02:00  INFO 7672 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T11:41:28.064+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:41:28.245+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:41:28.265+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T11:41:28.384+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2ffeaa18
+2025-10-17T11:41:28.386+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T11:41:28.427+02:00  WARN 7672 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:41:28.439+02:00  INFO 7672 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -26,151 +28,48 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:15:08.978+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:15:08.981+02:00  INFO 16776 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:15:09.094+02:00  WARN 16776 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:15:09.250+02:00  WARN 16776 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 5f0b27a7-035d-4319-825a-3d18f73207b7
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:15:09.257+02:00  INFO 16776 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:15:09.678+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:15:09.727+02:00  INFO 16776 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
-2025-10-16T09:15:09.739+02:00  INFO 16776 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.579 seconds (process running for 4.197)
-2025-10-16T09:15:26.467+02:00  INFO 16776 --- [minicord_backend] [http-nio-8080-exec-2] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
+2025-10-17T11:41:29.028+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:41:29.067+02:00  INFO 7672 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:41:29.203+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-17T11:41:29.733+02:00  INFO 7672 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:41:29.734+02:00  WARN 7672 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:41:29.814+02:00  WARN 7672 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:41:30.229+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:41:30.261+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:41:30.267+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.94 seconds (process running for 4.382)
+2025-10-17T11:41:33.750+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:41:33.750+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:41:33.752+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T11:41:33.790+02:00  WARN 7672 --- [minicord_backend] [http-nio-8090-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/regist.]
+2025-10-17T11:41:45.333+02:00  WARN 7672 --- [minicord_backend] [http-nio-8090-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/regist.]
+2025-10-17T11:42:08.638+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-10] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
  Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:15:26.474+02:00  INFO 16776 --- [minicord_backend] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:15:26.474+02:00  INFO 16776 --- [minicord_backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:15:26.475+02:00  INFO 16776 --- [minicord_backend] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:16:00.292+02:00  INFO 16776 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:16:00.297+02:00  INFO 16776 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:16:00.300+02:00  INFO 16776 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:16:00.302+02:00  INFO 16776 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T09:16:00.305+02:00  INFO 16776 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-10-16T09:16:02.135+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 13860 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:16:02.137+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:16:02.172+02:00  INFO 13860 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:16:02.172+02:00  INFO 13860 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:16:02.731+02:00  INFO 13860 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:16:02.733+02:00  INFO 13860 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:16:02.746+02:00  INFO 13860 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:16:03.283+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:16:03.301+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:16:03.301+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:16:03.353+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:16:03.354+02:00  INFO 13860 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1181 ms
-2025-10-16T09:16:03.562+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:16:03.611+02:00  INFO 13860 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:16:03.648+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:16:03.913+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:16:03.944+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:16:04.087+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54bc2910
-2025-10-16T09:16:04.088+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:16:04.148+02:00  WARN 13860 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:16:04.171+02:00  INFO 13860 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:16:04.474+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:16:04.479+02:00  INFO 13860 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:16:04.609+02:00  WARN 13860 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:16:04.777+02:00  WARN 13860 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: e7447953-ff78-45d1-8069-5aa548b26df0
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:16:04.781+02:00  INFO 13860 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:16:05.118+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:16:05.148+02:00  INFO 13860 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:16:05.157+02:00  INFO 13860 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.396 seconds (process running for 3.918)
-2025-10-16T09:16:09.108+02:00  INFO 13860 --- [minicord_backend] [http-nio-8090-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
- Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:16:09.115+02:00  INFO 13860 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:16:09.115+02:00  INFO 13860 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:16:09.116+02:00  INFO 13860 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:28:22.583+02:00  INFO 13860 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:28:22.590+02:00  INFO 13860 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:28:22.594+02:00  INFO 13860 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:28:22.596+02:00  INFO 13860 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T09:28:22.600+02:00  INFO 13860 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-10-16T09:34:57.510+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:34:57.512+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:34:57.542+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:34:57.542+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:34:58.145+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:34:58.146+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:34:58.160+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:34:58.631+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:34:58.643+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:34:58.643+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:34:58.676+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:34:58.677+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1135 ms
-2025-10-16T09:34:58.846+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:34:58.877+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:34:58.897+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:34:59.061+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:34:59.083+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:34:59.192+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4136ffcb
-2025-10-16T09:34:59.193+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:34:59.234+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:34:59.245+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:34:59.451+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:34:59.454+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:34:59.555+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:34:59.690+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 34fdf028-ffae-4407-a43d-86ac849daf1a
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:34:59.696+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:34:59.726+02:00  WARN 10388 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [*] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
-2025-10-16T09:34:59.994+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:35:00.023+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:35:00.029+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 2.855 seconds (process running for 3.427)
-2025-10-16T09:35:05.192+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
- Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:35:05.207+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:35:05.208+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:35:05.211+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
-2025-10-16T09:35:20.998+02:00  INFO 10388 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2025-10-16T09:35:21.003+02:00  INFO 10388 --- [minicord_backend] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:35:21.010+02:00  INFO 10388 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:35:21.015+02:00  INFO 10388 --- [minicord_backend] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:35:21.018+02:00  INFO 10388 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T09:35:21.023+02:00  INFO 10388 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-10-16T09:35:21.117+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:35:21.117+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:35:21.383+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:35:21.384+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:35:21.387+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:35:21.473+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:35:21.473+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:35:21.473+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:35:21.492+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:35:21.492+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 374 ms
-2025-10-16T09:35:21.545+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:35:21.548+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:35:21.556+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:35:21.557+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
-2025-10-16T09:35:21.566+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@543605ae
-2025-10-16T09:35:21.566+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
-2025-10-16T09:35:21.568+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:35:21.569+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:42:09.001+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 113 ms
+2025-10-17T11:42:38.943+02:00  WARN 7672 --- [minicord_backend] [http-nio-8090-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/regist.]
+2025-10-17T11:44:20.184+02:00  INFO 7672 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2025-10-17T11:44:20.187+02:00  INFO 7672 --- [minicord_backend] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:44:20.193+02:00  INFO 7672 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:44:20.196+02:00  INFO 7672 --- [minicord_backend] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:44:20.198+02:00  INFO 7672 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T11:44:20.203+02:00  INFO 7672 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T11:44:20.316+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 7672 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:44:20.316+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:44:20.513+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:44:20.513+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:44:20.520+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025-10-17T11:44:20.619+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:44:20.620+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:44:20.620+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:44:20.635+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:44:20.636+02:00  INFO 7672 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 317 ms
+2025-10-17T11:44:20.661+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:44:20.663+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:44:20.670+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:44:20.672+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-10-17T11:44:20.685+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5d808386
+2025-10-17T11:44:20.685+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-10-17T11:44:20.687+02:00  WARN 7672 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:44:20.687+02:00  INFO 7672 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -178,378 +77,46 @@ This generated password is for development use only. Your security configuration
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:35:21.585+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:35:21.586+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:35:21.627+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:35:21.701+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: dba88279-4174-4e06-a149-1232351644b6
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:35:21.702+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:35:21.706+02:00  WARN 10388 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [*] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
-2025-10-16T09:35:21.785+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:35:21.795+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:35:21.800+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.709 seconds (process running for 25.198)
-2025-10-16T09:35:21.802+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2025-10-16T09:35:26.998+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:35:26.999+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:35:27.000+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:41:20.626+02:00  INFO 10388 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (1 addition, 0 deletions, 1 modification)
-2025-10-16T09:41:20.627+02:00  INFO 10388 --- [minicord_backend] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:41:20.636+02:00  INFO 10388 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:41:20.638+02:00  INFO 10388 --- [minicord_backend] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:41:20.639+02:00  INFO 10388 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
-2025-10-16T09:41:20.641+02:00  INFO 10388 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
-2025-10-16T09:41:20.736+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:41:20.737+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:41:20.926+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:41:20.927+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:41:20.929+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:41:21.024+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:41:21.024+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:41:21.025+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:41:21.037+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:41:21.038+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 299 ms
-2025-10-16T09:41:21.075+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:41:21.077+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:41:21.081+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:41:21.083+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
-2025-10-16T09:41:21.093+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7aeab4e4
-2025-10-16T09:41:21.094+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
-2025-10-16T09:41:21.095+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:41:21.095+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:41:21.106+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:41:21.107+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:41:21.146+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:41:21.201+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 96c78789-a5a7-49bb-8e94-21968ef1ec09
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:41:21.202+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:41:21.209+02:00  WARN 10388 --- [minicord_backend] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'securityFilterChain' defined in class path resource [com/mwu/backend/config/SecurityFilterChainConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'securityFilterChain' threw exception with message: class java.util.ImmutableCollections$List12 cannot be cast to class org.springframework.security.web.util.matcher.RequestMatcher (java.util.ImmutableCollections$List12 is in module java.base of loader 'bootstrap'; org.springframework.security.web.util.matcher.RequestMatcher is in unnamed module of loader 'app')
-2025-10-16T09:41:21.209+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:41:21.209+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
-2025-10-16T09:41:21.246+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
-2025-10-16T09:41:21.246+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
-2025-10-16T09:41:21.252+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2025-10-16T09:41:21.265+02:00 ERROR 10388 --- [minicord_backend] [restartedMain] o.s.boot.SpringApplication               : Application run failed
-
-org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'securityFilterChain' defined in class path resource [com/mwu/backend/config/SecurityFilterChainConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'securityFilterChain' threw exception with message: class java.util.ImmutableCollections$List12 cannot be cast to class org.springframework.security.web.util.matcher.RequestMatcher (java.util.ImmutableCollections$List12 is in module java.base of loader 'bootstrap'; org.springframework.security.web.util.matcher.RequestMatcher is in unnamed module of loader 'app')
-	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.resolveMethodArguments(AutowiredAnnotationBeanPostProcessor.java:896) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.inject(AutowiredAnnotationBeanPostProcessor.java:849) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1221) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1187) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1123) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987) ~[spring-context-6.2.11.jar:6.2.11]
-	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.11.jar:6.2.11]
-	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.6.jar:3.5.6]
-	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.6.jar:3.5.6]
-	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.6.jar:3.5.6]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.6.jar:3.5.6]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.6.jar:3.5.6]
-	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.6.jar:3.5.6]
-	at com.mwu.backend.BackendApplication.main(BackendApplication.java:10) ~[classes/:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.6.jar:3.5.6]
-Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'securityFilterChain' defined in class path resource [com/mwu/backend/config/SecurityFilterChainConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'securityFilterChain' threw exception with message: class java.util.ImmutableCollections$List12 cannot be cast to class org.springframework.security.web.util.matcher.RequestMatcher (java.util.ImmutableCollections$List12 is in module java.base of loader 'bootstrap'; org.springframework.security.web.util.matcher.RequestMatcher is in unnamed module of loader 'app')
-	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.addCandidateEntry(DefaultListableBeanFactory.java:2011) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.findAutowireCandidates(DefaultListableBeanFactory.java:1975) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveMultipleBeanCollection(DefaultListableBeanFactory.java:1865) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveMultipleBeans(DefaultListableBeanFactory.java:1833) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1709) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1643) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredMethodElement.resolveMethodArguments(AutowiredAnnotationBeanPostProcessor.java:888) ~[spring-beans-6.2.11.jar:6.2.11]
-	... 25 common frames omitted
-Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'securityFilterChain' threw exception with message: class java.util.ImmutableCollections$List12 cannot be cast to class org.springframework.security.web.util.matcher.RequestMatcher (java.util.ImmutableCollections$List12 is in module java.base of loader 'bootstrap'; org.springframework.security.web.util.matcher.RequestMatcher is in unnamed module of loader 'app')
-	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:200) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:89) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:169) ~[spring-beans-6.2.11.jar:6.2.11]
-	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653) ~[spring-beans-6.2.11.jar:6.2.11]
-	... 42 common frames omitted
-Caused by: java.lang.ClassCastException: class java.util.ImmutableCollections$List12 cannot be cast to class org.springframework.security.web.util.matcher.RequestMatcher (java.util.ImmutableCollections$List12 is in module java.base of loader 'bootstrap'; org.springframework.security.web.util.matcher.RequestMatcher is in unnamed module of loader 'app')
-	at com.mwu.backend.config.SecurityFilterChainConfig.lambda$securityFilterChain$0(SecurityFilterChainConfig.java:29) ~[classes/:na]
-	at org.springframework.security.config.annotation.web.builders.HttpSecurity.authorizeHttpRequests(HttpSecurity.java:1491) ~[spring-security-config-6.5.5.jar:6.5.5]
-	at com.mwu.backend.config.SecurityFilterChainConfig.securityFilterChain(SecurityFilterChainConfig.java:27) ~[classes/:na]
-	at com.mwu.backend.config.SecurityFilterChainConfig$$SpringCGLIB$$0.CGLIB$securityFilterChain$0(<generated>) ~[classes/:na]
-	at com.mwu.backend.config.SecurityFilterChainConfig$$SpringCGLIB$$FastClass$$1.invoke(<generated>) ~[classes/:na]
-	at org.springframework.cglib.proxy.MethodProxy.invokeSuper(MethodProxy.java:258) ~[spring-core-6.2.11.jar:6.2.11]
-	at org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor.intercept(ConfigurationClassEnhancer.java:400) ~[spring-context-6.2.11.jar:6.2.11]
-	at com.mwu.backend.config.SecurityFilterChainConfig$$SpringCGLIB$$0.securityFilterChain(<generated>) ~[classes/:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
-	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:172) ~[spring-beans-6.2.11.jar:6.2.11]
-	... 45 common frames omitted
-
-2025-10-16T09:43:40.350+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:43:40.350+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:43:40.465+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:43:40.465+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:43:40.466+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:43:40.528+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:43:40.530+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:43:40.530+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:43:40.544+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:43:40.544+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 193 ms
-2025-10-16T09:43:40.568+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:43:40.571+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:43:40.576+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:43:40.576+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
-2025-10-16T09:43:40.586+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7b22699f
-2025-10-16T09:43:40.586+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
-2025-10-16T09:43:40.588+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:43:40.588+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:43:40.598+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:43:40.599+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:43:40.620+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:43:40.718+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 9865e750-ca00-4678-bfc7-180cd1392cdb
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:43:40.719+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:43:40.742+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:43:40.753+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:43:40.756+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.42 seconds (process running for 524.153)
-2025-10-16T09:43:40.758+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
-
-
-==========================
-CONDITION EVALUATION DELTA
-==========================
-
-
-Positive matches:
------------------
-
-   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration matched:
-      - AllNestedConditions 2 matched 0 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) did not find any beans; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
-
-   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration matched:
-      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
-      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
-
-
-Negative matches:
------------------
-
-    None
-
-
-Exclusions:
------------
-
-    None
-
-
-Unconditional classes:
-----------------------
-
-    None
-
-
-
-2025-10-16T09:45:14.179+02:00  INFO 10388 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
-2025-10-16T09:45:14.181+02:00  INFO 10388 --- [minicord_backend] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:45:14.197+02:00  INFO 10388 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:45:14.200+02:00  INFO 10388 --- [minicord_backend] [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:45:14.201+02:00  INFO 10388 --- [minicord_backend] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
-2025-10-16T09:45:14.205+02:00  INFO 10388 --- [minicord_backend] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
-2025-10-16T09:45:14.300+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:45:14.300+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:45:14.482+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:45:14.483+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:45:14.485+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:45:14.608+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:45:14.611+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:45:14.611+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:45:14.630+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:45:14.630+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 328 ms
-2025-10-16T09:45:14.667+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:45:14.669+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:45:14.677+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:45:14.678+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
-2025-10-16T09:45:14.693+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6f280aee
-2025-10-16T09:45:14.694+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
-2025-10-16T09:45:14.697+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:45:14.697+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:45:14.727+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:45:14.727+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:45:14.763+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:45:14.903+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 6649b86d-a559-4f34-9ea2-9eddfd55c52d
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:45:14.904+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:45:14.933+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:45:14.944+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:45:14.948+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.675 seconds (process running for 618.345)
-2025-10-16T09:45:14.948+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2025-10-16T09:45:16.351+02:00  INFO 10388 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
-2025-10-16T09:45:16.353+02:00  INFO 10388 --- [minicord_backend] [Thread-18] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:45:16.358+02:00  INFO 10388 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:45:16.362+02:00  INFO 10388 --- [minicord_backend] [Thread-18] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:45:16.362+02:00  INFO 10388 --- [minicord_backend] [Thread-18] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
-2025-10-16T09:45:16.365+02:00  INFO 10388 --- [minicord_backend] [Thread-18] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
-2025-10-16T09:45:16.477+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10388 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:45:16.478+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:45:16.681+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:45:16.681+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:45:16.683+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:45:16.752+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:45:16.752+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:45:16.752+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:45:16.765+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:45:16.765+02:00  INFO 10388 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 286 ms
-2025-10-16T09:45:16.790+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:45:16.791+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:45:16.795+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:45:16.795+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
-2025-10-16T09:45:16.804+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@efc813e
-2025-10-16T09:45:16.804+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
-2025-10-16T09:45:16.806+02:00  WARN 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:45:16.806+02:00  INFO 10388 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:45:16.819+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:45:16.819+02:00  INFO 10388 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:45:16.861+02:00  WARN 10388 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:45:16.933+02:00  WARN 10388 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: de24e4b9-6bfe-4b09-94de-b642f96519c8
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:45:16.934+02:00  INFO 10388 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:45:17.001+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:45:17.010+02:00  INFO 10388 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:45:17.012+02:00  INFO 10388 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.563 seconds (process running for 620.41)
-2025-10-16T09:45:17.013+02:00  INFO 10388 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
-
-
-==========================
-CONDITION EVALUATION DELTA
-==========================
-
-
-Positive matches:
------------------
-
-    None
-
-
-Negative matches:
------------------
-
-   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration:
-      Did not match:
-         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
-
-   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration:
-      Did not match:
-         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
-      Matched:
-         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
-
-
-Exclusions:
------------
-
-    None
-
-
-Unconditional classes:
-----------------------
-
-    None
-
-
-
-2025-10-16T09:45:28.669+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:45:28.669+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:45:28.670+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:45:29.032+02:00  INFO 10388 --- [minicord_backend] [http-nio-8090-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 131 ms
-2025-10-16T09:47:01.093+02:00  INFO 10388 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:47:01.097+02:00  INFO 10388 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:47:01.098+02:00  INFO 10388 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:47:01.098+02:00  INFO 10388 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
-2025-10-16T09:47:01.100+02:00  INFO 10388 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
-2025-10-16T09:47:03.921+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 14288 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:47:03.922+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:47:03.953+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:47:03.953+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:47:04.528+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:47:04.530+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:47:04.545+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:47:05.020+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:47:05.033+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:47:05.033+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:47:05.079+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:47:05.080+02:00  INFO 14288 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1125 ms
-2025-10-16T09:47:05.233+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:47:05.266+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:47:05.288+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:47:05.523+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:47:05.555+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:47:05.727+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3448b452
-2025-10-16T09:47:05.728+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:47:05.795+02:00  WARN 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:47:05.815+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:44:20.721+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:44:20.727+02:00  INFO 7672 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:44:20.771+02:00  INFO 7672 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:44:20.772+02:00  WARN 7672 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:44:20.787+02:00  WARN 7672 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:44:20.833+02:00  WARN 7672 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:44:20.893+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:44:20.902+02:00  INFO 7672 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:44:20.905+02:00  INFO 7672 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.629 seconds (process running for 175.02)
+2025-10-17T11:44:20.907+02:00  INFO 7672 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-10-17T11:44:24.126+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:44:24.126+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:44:24.127+02:00  INFO 7672 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T11:44:24.132+02:00  WARN 7672 --- [minicord_backend] [http-nio-8090-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/register.]
+2025-10-17T11:44:28.844+02:00  INFO 7672 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:44:28.849+02:00  INFO 7672 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:44:28.851+02:00  INFO 7672 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:44:28.851+02:00  INFO 7672 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-10-17T11:44:28.853+02:00  INFO 7672 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-10-17T11:44:32.202+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 16164 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:44:32.203+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:44:32.233+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-17T11:44:32.233+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-17T11:44:32.828+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:44:32.829+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:44:32.871+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 1 JPA repository interface.
+2025-10-17T11:44:33.340+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:44:33.352+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:44:33.352+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:44:33.384+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:44:33.385+02:00  INFO 16164 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1152 ms
+2025-10-17T11:44:33.479+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:44:33.508+02:00  INFO 16164 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T11:44:33.530+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:44:33.711+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:44:33.731+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T11:44:33.853+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@11b8d520
+2025-10-17T11:44:33.855+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T11:44:33.894+02:00  WARN 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:44:33.906+02:00  INFO 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -557,49 +124,45 @@ Unconditional classes:
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:47:06.141+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:47:06.146+02:00  INFO 14288 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:47:06.317+02:00  WARN 14288 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:47:06.521+02:00  WARN 14288 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: eee52ca1-2a4b-445e-8f04-15703b2042d8
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:47:06.526+02:00  INFO 14288 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:47:06.925+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:47:06.958+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:47:06.973+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.38 seconds (process running for 3.822)
-2025-10-16T09:47:10.677+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
- Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:47:10.682+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:47:10.682+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:47:10.683+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:47:11.023+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 128 ms
-2025-10-16T09:48:48.528+02:00  INFO 14288 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
-2025-10-16T09:48:48.533+02:00  INFO 14288 --- [minicord_backend] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:48:48.541+02:00  INFO 14288 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:48:48.545+02:00  INFO 14288 --- [minicord_backend] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:48:48.548+02:00  INFO 14288 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T09:48:48.553+02:00  INFO 14288 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-10-16T09:48:48.635+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 14288 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:48:48.636+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:48:48.772+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:48:48.772+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:48:48.775+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:48:48.855+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:48:48.856+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:48:48.856+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:48:48.872+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:48:48.872+02:00  INFO 14288 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 235 ms
-2025-10-16T09:48:48.915+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:48:48.916+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:48:48.921+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:48:48.921+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
-2025-10-16T09:48:48.930+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6935b1a1
-2025-10-16T09:48:48.930+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
-2025-10-16T09:48:48.932+02:00  WARN 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:48:48.932+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:44:34.472+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:44:34.512+02:00  INFO 16164 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:44:34.655+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-17T11:44:35.194+02:00  INFO 16164 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:44:35.195+02:00  WARN 16164 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:44:35.266+02:00  WARN 16164 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:44:35.426+02:00  WARN 16164 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:44:35.671+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:44:35.700+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:44:35.706+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.842 seconds (process running for 4.342)
+2025-10-17T11:44:38.641+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:44:38.642+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:44:38.643+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T11:44:38.689+02:00  WARN 16164 --- [minicord_backend] [http-nio-8090-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/register.]
+2025-10-17T11:45:25.340+02:00  WARN 16164 --- [minicord_backend] [http-nio-8090-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/user/register.]
+2025-10-17T11:46:11.330+02:00  INFO 16164 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2025-10-17T11:46:11.333+02:00  INFO 16164 --- [minicord_backend] [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:46:11.340+02:00  INFO 16164 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:46:11.344+02:00  INFO 16164 --- [minicord_backend] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:11.347+02:00  INFO 16164 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T11:46:11.353+02:00  INFO 16164 --- [minicord_backend] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T11:46:11.425+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 16164 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:46:11.426+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:46:11.690+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:46:11.690+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:46:11.705+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 1 JPA repository interface.
+2025-10-17T11:46:11.841+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:46:11.842+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:46:11.842+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:46:11.865+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:46:11.866+02:00  INFO 16164 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 438 ms
+2025-10-17T11:46:11.903+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:46:11.905+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:46:11.912+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:46:11.912+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-10-17T11:46:11.923+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@27d578a4
+2025-10-17T11:46:11.923+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-10-17T11:46:11.926+02:00  WARN 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:46:11.927+02:00  INFO 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -607,81 +170,46 @@ This generated password is for development use only. Your security configuration
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:48:48.945+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:48:48.945+02:00  INFO 14288 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:48:48.967+02:00  WARN 14288 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:48:49.085+02:00  WARN 14288 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: e2d1fc6d-0e42-4037-9f88-b391e9d012b6
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:48:49.086+02:00  INFO 14288 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:48:49.110+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:48:49.118+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:48:49.121+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.508 seconds (process running for 105.969)
-2025-10-16T09:48:49.124+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
-
-
-==========================
-CONDITION EVALUATION DELTA
-==========================
-
-
-Positive matches:
------------------
-
-   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration matched:
-      - AllNestedConditions 2 matched 0 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) did not find any beans; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
-
-   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration matched:
-      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
-      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
-
-
-Negative matches:
------------------
-
-    None
-
-
-Exclusions:
------------
-
-    None
-
-
-Unconditional classes:
-----------------------
-
-    None
-
-
-
-2025-10-16T09:48:50.532+02:00  INFO 14288 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (2 additions, 0 deletions, 0 modifications)
-2025-10-16T09:48:50.534+02:00  INFO 14288 --- [minicord_backend] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:48:50.542+02:00  INFO 14288 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:48:50.546+02:00  INFO 14288 --- [minicord_backend] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:48:50.547+02:00  INFO 14288 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
-2025-10-16T09:48:50.552+02:00  INFO 14288 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
-2025-10-16T09:48:50.624+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 14288 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:48:50.624+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:48:50.734+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:48:50.734+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:48:50.736+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:48:50.812+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:48:50.813+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:48:50.813+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:48:50.826+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:48:50.826+02:00  INFO 14288 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 201 ms
-2025-10-16T09:48:50.850+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:48:50.851+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:48:50.856+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:48:50.857+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
-2025-10-16T09:48:50.867+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2ffdf7f7
-2025-10-16T09:48:50.867+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
-2025-10-16T09:48:50.869+02:00  WARN 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:48:50.869+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:46:11.978+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:46:11.987+02:00  INFO 16164 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:12.060+02:00  INFO 16164 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:46:12.060+02:00  WARN 16164 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:46:12.089+02:00  WARN 16164 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:46:12.173+02:00  WARN 16164 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:46:12.274+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:46:12.287+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:46:12.291+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.894 seconds (process running for 100.927)
+2025-10-17T11:46:12.293+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-10-17T11:46:13.088+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:46:13.088+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:46:13.089+02:00  INFO 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T11:46:13.718+02:00  INFO 16164 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025-10-17T11:46:13.719+02:00  INFO 16164 --- [minicord_backend] [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:46:13.881+02:00  WARN 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1406, SQLState: 22001
+2025-10-17T11:46:13.881+02:00 ERROR 16164 --- [minicord_backend] [http-nio-8090-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : Data truncation: Data too long for column 'avatar_url' at row 1
+2025-10-17T11:46:13.892+02:00  WARN 16164 --- [minicord_backend] [http-nio-8090-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Data truncation: Data too long for column 'avatar_url' at row 1] [insert into users (avatar_url,create_time,email,password,update_time,user_account,user_name,user_role) values (?,?,?,?,?,?,?,?)]; SQL [insert into users (avatar_url,create_time,email,password,update_time,user_account,user_name,user_role) values (?,?,?,?,?,?,?,?)]]
+2025-10-17T11:46:13.917+02:00  INFO 16164 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:46:13.920+02:00  INFO 16164 --- [minicord_backend] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:13.921+02:00  INFO 16164 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-10-17T11:46:13.924+02:00  INFO 16164 --- [minicord_backend] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-10-17T11:46:14.004+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 16164 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:46:14.004+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:46:14.140+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:46:14.140+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:46:14.146+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 1 JPA repository interface.
+2025-10-17T11:46:14.230+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:46:14.231+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:46:14.231+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:46:14.250+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:46:14.252+02:00  INFO 16164 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 247 ms
+2025-10-17T11:46:14.281+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:46:14.282+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:46:14.287+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:46:14.287+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-10-17T11:46:14.297+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d7efe7f
+2025-10-17T11:46:14.297+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-10-17T11:46:14.300+02:00  WARN 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:46:14.300+02:00  INFO 16164 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -689,181 +217,42 @@ Unconditional classes:
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:48:50.879+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:48:50.879+02:00  INFO 14288 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:48:50.898+02:00  WARN 14288 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:48:50.930+02:00  WARN 14288 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: c80cd915-2abe-4dfb-884d-a5595ec3107a
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:48:50.931+02:00  INFO 14288 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:48:51.006+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:48:51.015+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:48:51.017+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.411 seconds (process running for 107.866)
-2025-10-16T09:48:51.018+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
-
-
-==========================
-CONDITION EVALUATION DELTA
-==========================
-
-
-Positive matches:
------------------
-
-    None
-
-
-Negative matches:
------------------
-
-   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration:
-      Did not match:
-         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
-
-   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration:
-      Did not match:
-         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
-      Matched:
-         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
-
-
-Exclusions:
------------
-
-    None
-
-
-Unconditional classes:
-----------------------
-
-    None
-
-
-
-2025-10-16T09:49:03.549+02:00  INFO 14288 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
-2025-10-16T09:49:03.550+02:00  INFO 14288 --- [minicord_backend] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:49:03.554+02:00  INFO 14288 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:49:03.556+02:00  INFO 14288 --- [minicord_backend] [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:03.556+02:00  INFO 14288 --- [minicord_backend] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
-2025-10-16T09:49:03.558+02:00  INFO 14288 --- [minicord_backend] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
-2025-10-16T09:49:03.632+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 14288 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:49:03.632+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:49:03.787+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:49:03.787+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:49:03.790+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:49:03.883+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:49:03.883+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:49:03.883+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:49:03.896+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:49:03.896+02:00  INFO 14288 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 262 ms
-2025-10-16T09:49:03.923+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:49:03.925+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:49:03.931+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:49:03.931+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
-2025-10-16T09:49:03.942+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@38aa869e
-2025-10-16T09:49:03.942+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
-2025-10-16T09:49:03.944+02:00  WARN 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:49:03.945+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:49:03.954+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:49:03.954+02:00  INFO 14288 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:03.982+02:00  WARN 14288 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:49:04.040+02:00  WARN 14288 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: a29cbdc3-c950-410c-b301-76d2e21b9577
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:49:04.041+02:00  INFO 14288 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:49:04.051+02:00  WARN 14288 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, /api/user/register, swagger-ui/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
-2025-10-16T09:49:04.157+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:49:04.165+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:49:04.167+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.553 seconds (process running for 121.016)
-2025-10-16T09:49:04.168+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2025-10-16T09:49:05.582+02:00  INFO 14288 --- [minicord_backend] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
-2025-10-16T09:49:05.583+02:00  INFO 14288 --- [minicord_backend] [Thread-15] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:49:05.588+02:00  INFO 14288 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:49:05.590+02:00  INFO 14288 --- [minicord_backend] [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:05.590+02:00  INFO 14288 --- [minicord_backend] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
-2025-10-16T09:49:05.592+02:00  INFO 14288 --- [minicord_backend] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
-2025-10-16T09:49:05.658+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 14288 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:49:05.658+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:49:05.834+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:49:05.834+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:49:05.837+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:49:05.934+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:49:05.935+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:49:05.935+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:49:05.957+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:49:05.957+02:00  INFO 14288 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 299 ms
-2025-10-16T09:49:05.998+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:49:06.000+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:49:06.005+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:49:06.005+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
-2025-10-16T09:49:06.014+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@141c2685
-2025-10-16T09:49:06.015+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
-2025-10-16T09:49:06.017+02:00  WARN 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:49:06.017+02:00  INFO 14288 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
-	Database driver: undefined/unknown
-	Database version: 8.0.43
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2025-10-16T09:49:06.030+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:49:06.030+02:00  INFO 14288 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:06.062+02:00  WARN 14288 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:49:06.108+02:00  WARN 14288 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 5dc8771c-e241-4f61-bcc9-0a909885ba4b
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:49:06.108+02:00  INFO 14288 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:49:06.113+02:00  WARN 14288 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, /api/user/register, swagger-ui/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
-2025-10-16T09:49:06.213+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:49:06.221+02:00  INFO 14288 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:49:06.224+02:00  INFO 14288 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.587 seconds (process running for 123.072)
-2025-10-16T09:49:06.225+02:00  INFO 14288 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2025-10-16T09:49:06.279+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:49:06.279+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:49:06.280+02:00  INFO 14288 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:49:17.443+02:00  INFO 14288 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:49:17.448+02:00  INFO 14288 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:49:17.450+02:00  INFO 14288 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:17.450+02:00  INFO 14288 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
-2025-10-16T09:49:17.452+02:00  INFO 14288 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
-2025-10-16T09:49:19.204+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 20508 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:49:19.206+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:49:19.251+02:00  INFO 20508 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:49:19.251+02:00  INFO 20508 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:49:20.096+02:00  INFO 20508 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:49:20.099+02:00  INFO 20508 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:49:20.119+02:00  INFO 20508 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:49:20.650+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:49:20.670+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:49:20.670+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:49:20.706+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:49:20.706+02:00  INFO 20508 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1454 ms
-2025-10-16T09:49:20.861+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:49:20.893+02:00  INFO 20508 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:49:20.915+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:49:21.082+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:49:21.102+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:49:21.287+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@38d791a2
-2025-10-16T09:49:21.291+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:49:21.356+02:00  WARN 20508 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:49:21.367+02:00  INFO 20508 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:46:14.331+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:46:14.336+02:00  INFO 16164 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:14.388+02:00  INFO 16164 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:46:14.389+02:00  WARN 16164 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:46:14.403+02:00  WARN 16164 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:46:14.444+02:00  WARN 16164 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:46:14.506+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:46:14.516+02:00  INFO 16164 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:46:14.519+02:00  INFO 16164 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 0.542 seconds (process running for 103.156)
+2025-10-17T11:46:14.521+02:00  INFO 16164 --- [minicord_backend] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-10-17T11:46:23.280+02:00  INFO 16164 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:46:23.286+02:00  INFO 16164 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:46:23.287+02:00  INFO 16164 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:23.288+02:00  INFO 16164 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-10-17T11:46:23.289+02:00  INFO 16164 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-10-17T11:46:25.400+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 10016 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:46:25.402+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:46:25.445+02:00  INFO 10016 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-17T11:46:25.445+02:00  INFO 10016 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-17T11:46:26.053+02:00  INFO 10016 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:46:26.054+02:00  INFO 10016 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:46:26.092+02:00  INFO 10016 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 1 JPA repository interface.
+2025-10-17T11:46:26.615+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:46:26.627+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:46:26.628+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:46:26.675+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:46:26.676+02:00  INFO 10016 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1230 ms
+2025-10-17T11:46:26.758+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:46:26.789+02:00  INFO 10016 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T11:46:26.811+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:46:26.993+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:46:27.013+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T11:46:27.126+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43aa0715
+2025-10-17T11:46:27.127+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T11:46:27.172+02:00  WARN 10016 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:46:27.186+02:00  INFO 10016 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -871,52 +260,48 @@ This generated password is for development use only. Your security configuration
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:49:21.585+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:49:21.589+02:00  INFO 20508 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:49:21.703+02:00  WARN 20508 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:49:21.835+02:00  WARN 20508 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 58685cad-59ab-4ca2-a39f-a264c07e26a0
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:49:21.840+02:00  INFO 20508 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:49:21.872+02:00  WARN 20508 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, /api/user/register, swagger-ui/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
-2025-10-16T09:49:22.195+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:49:22.227+02:00  INFO 20508 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:49:22.234+02:00  INFO 20508 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 3.457 seconds (process running for 3.922)
-2025-10-16T09:49:23.843+02:00  INFO 20508 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:49:23.844+02:00  INFO 20508 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:49:23.845+02:00  INFO 20508 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:50:05.216+02:00  INFO 20508 --- [minicord_backend] [http-nio-8090-exec-3] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
- Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:50:05.608+02:00  INFO 20508 --- [minicord_backend] [http-nio-8090-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 122 ms
-2025-10-16T09:50:34.733+02:00  INFO 20508 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T09:50:34.738+02:00  INFO 20508 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T09:50:34.743+02:00  INFO 20508 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:50:34.745+02:00  INFO 20508 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T09:50:34.750+02:00  INFO 20508 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2025-10-16T09:50:37.472+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 9300 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
-2025-10-16T09:50:37.473+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
-2025-10-16T09:50:37.504+02:00  INFO 9300 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2025-10-16T09:50:37.504+02:00  INFO 9300 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2025-10-16T09:50:38.087+02:00  INFO 9300 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2025-10-16T09:50:38.088+02:00  INFO 9300 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2025-10-16T09:50:38.103+02:00  INFO 9300 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
-2025-10-16T09:50:38.556+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
-2025-10-16T09:50:38.574+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-10-16T09:50:38.574+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
-2025-10-16T09:50:38.618+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-10-16T09:50:38.619+02:00  INFO 9300 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1114 ms
-2025-10-16T09:50:38.766+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2025-10-16T09:50:38.797+02:00  INFO 9300 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
-2025-10-16T09:50:38.818+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2025-10-16T09:50:38.979+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2025-10-16T09:50:39.000+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2025-10-16T09:50:39.115+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@138c6784
-2025-10-16T09:50:39.116+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2025-10-16T09:50:39.154+02:00  WARN 9300 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2025-10-16T09:50:39.164+02:00  INFO 9300 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2025-10-17T11:46:27.785+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:46:27.821+02:00  INFO 10016 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:46:27.995+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-17T11:46:28.510+02:00  INFO 10016 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:46:28.510+02:00  WARN 10016 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:46:28.580+02:00  WARN 10016 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:46:28.750+02:00  WARN 10016 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:46:29.022+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:46:29.052+02:00  INFO 10016 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:46:29.060+02:00  INFO 10016 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 4.001 seconds (process running for 4.441)
+2025-10-17T11:46:33.890+02:00  INFO 10016 --- [minicord_backend] [http-nio-8090-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:46:33.891+02:00  INFO 10016 --- [minicord_backend] [http-nio-8090-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:46:33.892+02:00  INFO 10016 --- [minicord_backend] [http-nio-8090-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T11:46:34.959+02:00  WARN 10016 --- [minicord_backend] [http-nio-8090-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1406, SQLState: 22001
+2025-10-17T11:46:34.960+02:00 ERROR 10016 --- [minicord_backend] [http-nio-8090-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : Data truncation: Data too long for column 'avatar_url' at row 1
+2025-10-17T11:46:34.977+02:00  WARN 10016 --- [minicord_backend] [http-nio-8090-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Data truncation: Data too long for column 'avatar_url' at row 1] [insert into users (avatar_url,create_time,email,password,update_time,user_account,user_name,user_role) values (?,?,?,?,?,?,?,?)]; SQL [insert into users (avatar_url,create_time,email,password,update_time,user_account,user_name,user_role) values (?,?,?,?,?,?,?,?)]]
+2025-10-17T11:47:46.801+02:00  INFO 10016 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:47:46.806+02:00  INFO 10016 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:47:46.809+02:00  INFO 10016 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:47:46.810+02:00  INFO 10016 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T11:47:46.815+02:00  INFO 10016 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T11:47:50.386+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Starting BackendApplication using Java 21.0.8 with PID 23228 (E:\youtube\minicord\backend\target\classes started by mwu42 in E:\youtube\minicord\backend)
+2025-10-17T11:47:50.388+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : The following 1 profile is active: "dev"
+2025-10-17T11:47:50.438+02:00  INFO 23228 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-17T11:47:50.439+02:00  INFO 23228 --- [minicord_backend] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-17T11:47:51.107+02:00  INFO 23228 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2025-10-17T11:47:51.109+02:00  INFO 23228 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T11:47:51.172+02:00  INFO 23228 --- [minicord_backend] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2025-10-17T11:47:51.659+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2025-10-17T11:47:51.670+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T11:47:51.671+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T11:47:51.705+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T11:47:51.706+02:00  INFO 23228 --- [minicord_backend] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1267 ms
+2025-10-17T11:47:51.796+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T11:47:51.827+02:00  INFO 23228 --- [minicord_backend] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T11:47:51.850+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T11:47:52.048+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T11:47:52.066+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T11:47:52.182+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1e7981cd
+2025-10-17T11:47:52.183+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T11:47:52.222+02:00  WARN 23228 --- [minicord_backend] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T11:47:52.236+02:00  INFO 23228 --- [minicord_backend] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.43
@@ -924,27 +309,21 @@ This generated password is for development use only. Your security configuration
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2025-10-16T09:50:39.385+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2025-10-16T09:50:39.389+02:00  INFO 9300 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T09:50:39.501+02:00  WARN 9300 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2025-10-16T09:50:39.625+02:00  WARN 9300 --- [minicord_backend] [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
-
-Using generated security password: 0e4a1e73-7a95-4ba5-95d4-1d487fecf8de
-
-This generated password is for development use only. Your security configuration must be updated before running your application in production.
-
-2025-10-16T09:50:39.630+02:00  INFO 9300 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2025-10-16T09:50:39.920+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
-2025-10-16T09:50:39.947+02:00  INFO 9300 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
-2025-10-16T09:50:39.953+02:00  INFO 9300 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 2.812 seconds (process running for 3.266)
-2025-10-16T09:50:43.031+02:00  INFO 9300 --- [minicord_backend] [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-10-16T09:50:43.031+02:00  INFO 9300 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-10-16T09:50:43.032+02:00  INFO 9300 --- [minicord_backend] [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2025-10-16T09:50:47.466+02:00  INFO 9300 --- [minicord_backend] [http-nio-8090-exec-3] o.apache.tomcat.util.http.parser.Cookie  : A cookie header was received [Hm_lvt_2ea20ae8da307f7b54137ae9b4fc95b0=1759222187,1759226459,1759245391,1759255752;] that contained an invalid cookie. That cookie will be ignored.
- Note: further occurrences of this error will be logged at DEBUG level.
-2025-10-16T09:50:47.791+02:00  INFO 9300 --- [minicord_backend] [http-nio-8090-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 108 ms
-2025-10-16T10:08:37.586+02:00  INFO 9300 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
-2025-10-16T10:08:37.592+02:00  INFO 9300 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
-2025-10-16T10:08:37.595+02:00  INFO 9300 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2025-10-16T10:08:37.597+02:00  INFO 9300 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2025-10-16T10:08:37.601+02:00  INFO 9300 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T11:47:52.813+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T11:47:52.850+02:00  INFO 23228 --- [minicord_backend] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:47:53.030+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-10-17T11:47:53.574+02:00  INFO 23228 --- [minicord_backend] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-10-17T11:47:53.575+02:00  WARN 23228 --- [minicord_backend] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-10-17T11:47:53.671+02:00  WARN 23228 --- [minicord_backend] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T11:47:53.834+02:00  WARN 23228 --- [minicord_backend] [restartedMain] thorizationManagerRequestMatcherRegistry : One of the patterns in [/api/user/login, api/user/register, /test/**, /v3/api-docs, /v3/api-docs/**, /swagger-ui.html, /swagger-ui/**, /swagger-resources/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+2025-10-17T11:47:54.089+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-17T11:47:54.120+02:00  INFO 23228 --- [minicord_backend] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2025-10-17T11:47:54.127+02:00  INFO 23228 --- [minicord_backend] [restartedMain] com.mwu.backend.BackendApplication       : Started BackendApplication in 4.125 seconds (process running for 4.576)
+2025-10-17T11:47:57.448+02:00  INFO 23228 --- [minicord_backend] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T11:47:57.449+02:00  INFO 23228 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T11:47:57.451+02:00  INFO 23228 --- [minicord_backend] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T11:49:18.928+02:00  INFO 23228 --- [minicord_backend] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T11:49:18.933+02:00  INFO 23228 --- [minicord_backend] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T11:49:18.936+02:00  INFO 23228 --- [minicord_backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T11:49:18.938+02:00  INFO 23228 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T11:49:18.941+02:00  INFO 23228 --- [minicord_backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -28,6 +28,7 @@ public class User {
     private String password;
 
     private String avatarUrl;
+    private String email;
 
     @Column(nullable = false)
     private String userRole = "user";

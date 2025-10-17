@@ -21,8 +21,13 @@ public class UserDetailsServiceImpl implements UserDetailsService {
         if (user.isEmpty()) {
             throw new UsernameNotFoundException("User not found in the database from UserDetailsServiceImpl given username: " + username);
         }
+        User userGet = user.get();
         UserProfileDetails userProfileDetails = new UserProfileDetails();
+        userProfileDetails.setUserRole(userGet.getUserRole());
+        userProfileDetails.setPassword(userGet.getPassword());
+        userProfileDetails.setUserName(username);
 
-        return null;
+
+        return userProfileDetails;
     }
 }

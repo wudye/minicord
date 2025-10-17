@@ -31,3 +31,5 @@ springdoc:
 
 jwt:
   secret: IfNB0ZsvWCv0N1lPaex3FjVCdsdf/4GxSx12O93cXN0=
+  expiration: 1000 * 60 * 60
+
