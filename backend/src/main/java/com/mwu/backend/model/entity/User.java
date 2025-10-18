@@ -31,7 +31,7 @@ public class User {
     private String email;
 
     @Column(nullable = false)
-    private String userRole = "user";
+    private String userRole = "USER";
 
     @Column(name="create_time")
     @CreationTimestamp

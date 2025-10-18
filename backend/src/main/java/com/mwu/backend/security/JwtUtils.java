@@ -19,11 +19,28 @@ public class JwtUtils {
     @Value("${jwt.secret}")
     private String jwtSecret;
 
-    @Value("${jwt.expiration")
-    private String jwtExpiration;
+    @Value("${jwt.expiration}")
+    private Long jwtExpiration;
 
+//    private Long refrshTokenExpiration = "604800000"; // 7 days in milliseconds
 
     public String generateToken(String userName, String role) {
+        Map<String, String> claims = new HashMap<>();
+        claims.put("userName", userName);
+        claims.put("role", role );
+
+        String t =  Jwts.builder()
+                .claims(claims)
+                .issuedAt(new Date())
+                .expiration(new Date(System.currentTimeMillis() + jwtExpiration))
+                .signWith(generateTypeKey())
+                .compact();
+
+        return  t;
+
+    }
+
+    public String generateRefreshToken(String userName, String role) {
         Map<String, String> claims = new HashMap<>();
         claims.put("userName", userName);
         claims.put("role", role );

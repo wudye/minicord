@@ -1,5 +1,7 @@
 package com.mwu.backend.controller;
 
+import com.mwu.backend.model.requests.LoginRequest;
+import com.mwu.backend.model.responses.LoginResponse;
 import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.service.UserService;
 import lombok.RequiredArgsConstructor;
@@ -22,5 +24,11 @@ public class UserController {
         userService.registAndCreateUser(user);
         return "User regist success";
 
+    }
+    @PostMapping("/login")
+    public ResponseEntity<LoginResponse> login(@RequestBody LoginRequest request) {
+
+
+        return ResponseEntity.ok(userService.login(request));
     }
  }

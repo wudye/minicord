@@ -2,12 +2,23 @@ package com.mwu.backend.service.impl;
 
 import com.mwu.backend.exceptions.UserControllerException;
 import com.mwu.backend.model.entity.User;
+import com.mwu.backend.model.requests.LoginRequest;
+import com.mwu.backend.model.responses.LoginResponse;
 import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.repository.UserRepository;
+import com.mwu.backend.security.JwtUtils;
 import com.mwu.backend.service.UserService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.authentication.BadCredentialsException;
+import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
+import org.springframework.security.core.Authentication;
+import org.springframework.security.core.AuthenticationException;
+import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+
+import java.util.Optional;
 
 @Service
 @RequiredArgsConstructor
@@ -15,6 +26,8 @@ public class UserServiceImpl implements UserService {
 
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
+    private final JwtUtils jwtUtils;
+    private final AuthenticationManager authenticationManager;
 
     @Override
     public void registAndCreateUser(RegistUser user) {
@@ -45,5 +58,54 @@ public class UserServiceImpl implements UserService {
         userRepository.save(user1);
 
 
+    }
+
+    @Override
+    public LoginResponse login(LoginRequest request) {
+        if (request == null) {
+            throw new UserControllerException("LoginRequest is null in UserServiceImpl login");
+        }
+
+        String userName = request.getUserName();
+        String password = request.getPassword();
+
+        Optional<User> user = userRepository.findByUserName(userName);
+        if (user.isEmpty()) {
+            throw new UserControllerException("User not found in the database from UserServiceImpl given username: " + userName);
+        }
+
+        User userGet = user.get();
+
+        // validate password comparison
+
+        if (!passwordEncoder.matches(password,  userGet.getPassword())) {
+            throw new UserControllerException("Invalid password for username: " + userName);
+        }
+        //  generate token
+        String accessToken = jwtUtils.generateToken(userName, userGet.getUserRole());
+        String refreshToken = jwtUtils.generateRefreshToken(userName, userGet.getUserRole());
+
+        authenticationManager.authenticate(
+                new UsernamePasswordAuthenticationToken(
+                        userName,
+                        password
+                )
+        );
+
+
+
+
+        // return response
+        LoginResponse response = new LoginResponse();
+        response.setAccessToken(accessToken);
+        response.setRefreshToken(refreshToken);
+        response.setUserId(String.valueOf(userGet.getId()));
+        response.setUserAccount(userGet.getUserAccount());
+        response.setEmail(userGet.getEmail());
+        response.setUserName(userGet.getUserName());
+        response.setAvatarUrl(userGet.getAvatarUrl());
+
+
+        return response;
     }
 }
