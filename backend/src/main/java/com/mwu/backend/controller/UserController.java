@@ -6,10 +6,7 @@ import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/user")
@@ -31,4 +28,37 @@ public class UserController {
 
         return ResponseEntity.ok(userService.login(request));
     }
- }
+
+
+    //crud for user
+
+    // get the user profile info the current login user,  send to the groupList, friendList
+    // give the frontend pageable type info
+    @GetMapping("")
+    private String getUserProfile() {
+        System.out.println("UserController.getUserProfile");
+        return "User profile info";
+    }
+    private String updateUser() {
+        System.out.println("UserController.updateUser");
+        return "User update success";
+    }
+
+
+    // only admin can delete user
+    @DeleteMapping("/{userId}")
+    public String deleteUser(@PathVariable Long userId) {
+        System.out.println("UserController.deleteUser");
+        return "User delete success";
+    }
+
+
+    // only admin can check all users and all groups, friend list
+    // pageable type return  type
+    @GetMapping("/all")
+    public String getAll() {
+        System.out.println("UserController.getAllUsers");
+        return "Get all users success";
+    }
+
+}
