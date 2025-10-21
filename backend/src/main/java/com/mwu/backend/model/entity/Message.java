@@ -28,6 +28,9 @@ public class Message {
 
     private Long senderId;
 
+    @ManyToOne
+    @JoinColumn(name = "user_id")
+    private User user;
     private Long receiverId; // if private message
     @Enumerated(EnumType.STRING)
     private MessageTypes messageType;

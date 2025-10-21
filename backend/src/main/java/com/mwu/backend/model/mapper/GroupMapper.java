@@ -14,8 +14,8 @@ public class GroupMapper {
         groupDTO.setOwnerName(group.getOwnerName());
         groupDTO.setCreateAt(group.getCreateAt().toString());
         groupDTO.setUpdateAt(group.getUpdateAt().toString());
-        groupDTO.setUserList(group.getUserList().toString());
-        groupDTO.setChannelList(group.getChannelList().toString());
+        groupDTO.setUserList(group.getUserList());
+        groupDTO.setChannelList(group.getChannelList());
         return groupDTO;
     }
 }

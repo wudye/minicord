@@ -1,5 +1,6 @@
 package com.mwu.backend.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -31,6 +32,7 @@ public class Group {
             joinColumns = @JoinColumn(name = "group_id"),
             inverseJoinColumns = @JoinColumn(name = "user_id")
     )
+    @JsonIgnore
     private List<User> userList;
 
     private List<Long> userIds;
@@ -39,6 +41,7 @@ public class Group {
     private String groupName;
 
     @OneToMany(mappedBy = "group")
+    @JsonIgnore
     private List<Channel> channelList;
     @Column(name="create_time")
     @CreationTimestamp

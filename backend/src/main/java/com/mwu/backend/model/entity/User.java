@@ -1,9 +1,8 @@
 package com.mwu.backend.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
@@ -14,7 +13,8 @@ import java.util.List;
 @Table(name = "users")
 @AllArgsConstructor
 @NoArgsConstructor
-@Data
+@Getter
+@Setter
 public class User {
     
     @Id
@@ -36,6 +36,10 @@ public class User {
 
     // @ManyToMany, @OneToMany,  @OneToOne
     // group(id, users, channels(table, topics, id, users, messages))
+
+    @OneToMany(mappedBy = "user")
+    @JsonIgnore
+    private List<Message> messageList;
     @ManyToMany(mappedBy = "userList")
     private List<Group> groupList;
 
