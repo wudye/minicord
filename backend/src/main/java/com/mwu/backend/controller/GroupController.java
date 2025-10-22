@@ -9,6 +9,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.awt.print.Pageable;
+import java.util.List;
 
 @RestController
 @RequestMapping("/api/group")
@@ -28,12 +29,35 @@ public class GroupController {
     }
 
 
+    // only for admin use, get one page groups
     @GetMapping("/get")
-    public ResponseEntity<Page<GroupDTO>> getOnePageGroups(@RequestParam(name = "pageNum") int pageNum,  @RequestParam(name = "pageSize") int pageSize) {
+    public ResponseEntity<Page<GroupDTO>> adminGetOnePageGroups(@RequestParam(name = "pageNum") int pageNum,  @RequestParam(name = "pageSize") int pageSize) {
 
-        return ResponseEntity.ok(groupService.getOnePageGroups(pageNum, pageSize));
+        return ResponseEntity.ok(groupService.adminGetOnePageGroups(pageNum, pageSize));
     }
 
+    @GetMapping("/get/pagegroup")
+    public ResponseEntity<Page<GroupDTO>> userGetOnePageGroups(@RequestParam(name = "pageNum") int pageNum,  @RequestParam(name = "pageSize") int pageSize) {
+
+        return ResponseEntity.ok(groupService.userGetOnePageGroups(pageNum, pageSize));
+    }
+
+
+    @GetMapping("/get/users")
+    public ResponseEntity<List<String>> getGroupByName(@RequestParam String groupName) {
+        System.out.println("GroupController.getGroupByName ==" + groupName);
+        return ResponseEntity.ok(groupService.getUsersAllGroupName(groupName));
+    }
+
+    // http://localhost:8090/api/group/add/groupName=test2
+    @GetMapping("/add/{groupName}")
+    public ResponseEntity<GroupDTO> getOneGroup(@PathVariable String groupName) {
+        System.out.println("GroupController.getOneGroup ==" + groupName);
+        return ResponseEntity.ok(groupService.getOneGroup(groupName));
+    }
+
+    // you muse be the owner of the group to update or delete the group
+    // or admin can do that
     @PostMapping("/update")
     public String updateGroup() {
         System.out.println("GroupController.updateGroup");
@@ -46,9 +70,5 @@ public class GroupController {
         return "Group delete success";
     }
 
-    @GetMapping("/all")
-    public String getAll() {
-        System.out.println("GroupController.getAllGroups");
-        return "All groups info";
-    }
+
 }

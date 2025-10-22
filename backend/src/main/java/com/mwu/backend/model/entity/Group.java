@@ -53,4 +53,6 @@ public class Group {
     @Column(name="update_time")
     @UpdateTimestamp
     private LocalDateTime updateAt;
+
+
 }

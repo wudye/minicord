@@ -3,7 +3,7 @@ package com.mwu.backend.service;
 import com.mwu.backend.model.DTO.GroupDTO;
 import org.springframework.data.domain.Page;
 
-import java.awt.print.Pageable;
+import java.util.List;
 
 public interface GroupService {
     GroupDTO createGroup(String groupName);
@@ -11,5 +11,11 @@ public interface GroupService {
 
 
 
-    Page<GroupDTO> getOnePageGroups(int pageNum, int pageSize);
+    Page<GroupDTO> adminGetOnePageGroups(int pageNum, int pageSize);
+
+    Page<GroupDTO> userGetOnePageGroups(int pageNum, int pageSize);
+
+    GroupDTO getOneGroup(String GroupName);
+
+    List<String> getUsersAllGroupName(String groupName);
 }

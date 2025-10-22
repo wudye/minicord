@@ -1,22 +1,28 @@
 package com.mwu.backend.controller;
 
+import com.mwu.backend.service.FriendService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/friend")
 @RequiredArgsConstructor
 public class FriendController {
 
+    private final FriendService friendService;
 
     //crud for friend
-    @PostMapping("/add")
-    public String addFriend() {
-        System.out.println("FriendController.addFriend");
-        return "Friend add success";
+    @GetMapping("/add")
+    public ResponseEntity<?> addFriend(@RequestParam String friendName) {
+        try {
+            friendService.addFriend(friendName);
+            return ResponseEntity.status(HttpStatus.OK).body("Friend added successfully");
+        } catch (Exception e) {
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("Error adding friend: " + e.getMessage());
+        }
+
     }
     @PostMapping("/delete")
     public String deleteFriend() {

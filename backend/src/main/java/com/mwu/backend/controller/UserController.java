@@ -8,6 +8,8 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/api/user")
 @RequiredArgsConstructor
@@ -28,6 +30,17 @@ public class UserController {
 
         return ResponseEntity.ok(userService.login(request));
     }
+
+    @GetMapping("/get/groups")
+    public ResponseEntity<List<String>> getUserGroupName() {
+        return ResponseEntity.ok(userService.getUserGroupName());
+    }
+
+    @GetMapping("/get/groupIds")
+    public ResponseEntity<List<Long>> getUserGroupIds() {
+        return ResponseEntity.ok(userService.getUserGroupNameInGroupIds());
+    }
+
 
 
     //crud for user

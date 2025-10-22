@@ -1,6 +1,7 @@
 package com.mwu.backend.service.impl;
 
 import com.mwu.backend.exceptions.UserControllerException;
+import com.mwu.backend.model.entity.Group;
 import com.mwu.backend.model.entity.User;
 import com.mwu.backend.model.requests.LoginRequest;
 import com.mwu.backend.model.responses.LoginResponse;
@@ -18,6 +19,8 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Optional;
 
 @Service
@@ -107,5 +110,33 @@ public class UserServiceImpl implements UserService {
 
 
         return response;
+    }
+
+    @Override
+    public List<Long> getUserGroupNameInGroupIds() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        String username = authentication.getName();
+        Optional<User> userOptional = userRepository.findByUserName(username);
+        if (userOptional.isEmpty()) {
+            throw new UserControllerException("User not found in UserServiceImpl getUserGroupName");
+        }
+        User user = userOptional.get();
+
+        return user.getGroupIds();
+    }
+    @Override
+    public List<String> getUserGroupName() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        String username = authentication.getName();
+        Optional<User> userOptional = userRepository.findByUserName(username);
+        if (userOptional.isEmpty()) {
+            throw new UserControllerException("User not found in UserServiceImpl getUserGroupName");
+        }
+        User user = userOptional.get();
+        List<String> groupNames = new ArrayList<>();
+        for (Group group : user.getGroupList()) {
+            groupNames.add(group.getGroupName());
+        }
+        return groupNames;
     }
 }
