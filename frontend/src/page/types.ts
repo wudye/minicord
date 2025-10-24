@@ -7,6 +7,7 @@ export interface LoginResponse {
     userAccount: string;
     avatarUrl: string;
     email: string;
+    userRole: string;
 
 }
  

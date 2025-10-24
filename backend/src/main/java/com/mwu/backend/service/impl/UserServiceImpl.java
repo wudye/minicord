@@ -107,6 +107,7 @@ public class UserServiceImpl implements UserService {
         response.setEmail(userGet.getEmail());
         response.setUserName(userGet.getUserName());
         response.setAvatarUrl(userGet.getAvatarUrl());
+        response.setUserRole(userGet.getUserRole());
 
 
         return response;

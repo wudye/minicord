@@ -1,22 +1,29 @@
-import React, { use, useEffect } from 'react'
+import React, { useState, useEffect } from 'react'
 import { sentLoginRequest } from '../api/userApi'
 import type { LoginResponse } from './types';
 import { Avatar, Box, Container, Heading, Stack, Text
-    , FormControl, FormLabel, Input
+    , FormControl, FormLabel, Input, Button
 
  } from '@chakra-ui/react';
 import defaultAvatar from '../assets/avatar.png';
+import {useLocation, useNavigate } from 'react-router';
+import { useDispatch } from 'react-redux';
+import { login } from '../store/authSlice';
 const LoginPage:React.FC = () => {
 
-    const [userName, setUserName] = React.useState<string>('');
-    const [password, setPassword] = React.useState<string>('');
+    const [userName, setUserName] = useState<string>('');
+    const [password, setPassword] = useState<string>('');
     const [loginResponseData, setLoginResponseData] = React.useState<LoginResponse | null>(null);
+    const [loading, setLoading] = React.useState<boolean>(false);
+    const navigate = useNavigate();
+    const location = useLocation();
+    const dispatch = useDispatch();
 
 
     useEffect(() => {
-        loginRequest();
-    }, [userName])
-    const loginRequest = async() => {
+/*         loginRequest();
+ */    }, [userName])
+/*     const loginRequest = async() => {
         if(userName === ''){
             return;
         }
@@ -31,7 +38,35 @@ const LoginPage:React.FC = () => {
         } catch (error) {
             console.error("Login failed", error);
         }
+    } */
+
+    const onSubmit = async(e: React.FormEvent) => {
+        e.preventDefault();
+        if (userName.trim() === '' || password.trim() === '') {
+            alert('Please enter both username and password.');
+            return;
+        }
+        setLoading(true);
+        try {
+
+            const res = await sentLoginRequest({userName, password});
+
+
+            dispatch(login(res.data));
+
+
+            setLoginResponseData(res.data);
+            const fromPage = location.state?.from?.pathname || "/";
+            navigate(fromPage,  { replace: true });
+
+        }catch (error) {
+            console.error("Login failed", error);
+        } finally {
+
+            setLoading(false);
+        }
     }
+
 
   return (
     <Container className="mx-auto max-w-md px-4" py={12}>
@@ -46,7 +81,7 @@ const LoginPage:React.FC = () => {
                 <Text color="gray.500">your account to do communication</Text>
             </Stack>
 
-            <form>
+            <form onSubmit={onSubmit}>
                 <Stack  spacing={4}>
                     <FormControl id="userName" isRequired>
                         <FormLabel>user account</FormLabel>
@@ -69,6 +104,12 @@ const LoginPage:React.FC = () => {
                                                     
                         </FormControl>
                     </FormControl>
+                    <Button type="button" variant="outline" colorScheme="green" onClick={() => navigate("/register")}>
+                        Not a member? Sign up now
+                    </Button>
+                    <Button type="submit" colorScheme="blue" isLoading={loading} loadingText="Logging in..."> 
+                        Login
+                    </Button>
                 </Stack>
             </form>
         </Box>
