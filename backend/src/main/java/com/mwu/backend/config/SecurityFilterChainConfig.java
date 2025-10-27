@@ -1,6 +1,8 @@
 package com.mwu.backend.config;
 
 import com.mwu.backend.security.JwtAuthenticationFilter;
+import com.mwu.backend.security.Oauth2LoginFailureHandler;
+import com.mwu.backend.security.Oauth2LoginSuccessHandler;
 import com.mwu.backend.security.SecurityConstant;
 import jakarta.annotation.Resource;
 import lombok.RequiredArgsConstructor;
@@ -32,6 +34,8 @@ public class SecurityFilterChainConfig {
 
     private final AuthenticationProvider authenticationProvider;
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
+    private final Oauth2LoginSuccessHandler oauth2LoginSuccessHandler;
+    private final Oauth2LoginFailureHandler oauth2LoginFailureHandler;
 
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
@@ -43,10 +47,12 @@ public class SecurityFilterChainConfig {
                 .requestMatchers(ADMIN_URLS).hasRole("ADMIN")
                 .anyRequest().authenticated()
             )
-                //TODO for oath2 need to change IF_REQUIRED  to ALWAYS
-//                .oauth2Login(oauth2 -> oauth2
+              .oauth2Login(oauth2 -> oauth2
+                      .successHandler(oauth2LoginSuccessHandler)
+                      .failureHandler(oauth2LoginFailureHandler)
+                )
                 .sessionManagement(session
-                        ->session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
+                        ->session.sessionCreationPolicy(SessionCreationPolicy.IF_REQUIRED))
                 .authenticationProvider(authenticationProvider)
                 .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class)
 

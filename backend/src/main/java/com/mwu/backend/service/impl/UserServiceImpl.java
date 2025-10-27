@@ -1,6 +1,7 @@
 package com.mwu.backend.service.impl;
 
 import com.mwu.backend.exceptions.UserControllerException;
+import com.mwu.backend.model.DTO.UserDTO;
 import com.mwu.backend.model.entity.Group;
 import com.mwu.backend.model.entity.User;
 import com.mwu.backend.model.requests.LoginRequest;
@@ -125,6 +126,71 @@ public class UserServiceImpl implements UserService {
 
         return user.getGroupIds();
     }
+
+    @Override
+    public User findByEmail(String email) {
+
+        Optional<User> userOptional = userRepository.findByEmail(email);
+
+        if(userOptional.isPresent()) {
+            return userOptional.get();
+        }
+        return  null;
+
+
+
+    }
+
+    @Override
+    public UserDTO getCurrentUser() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        String username = authentication.getName();
+        Optional<User> userOptional = userRepository.findByUserName(username);
+        if (userOptional.isEmpty()) {
+            throw new UserControllerException("User not found in UserServiceImpl getCurrentUser");
+        }
+
+
+        User user = userOptional.get();
+        UserDTO userDTO = new UserDTO();
+        userDTO.setUserId(String.valueOf(user.getId()));
+        userDTO.setUserName(user.getUserName());
+        userDTO.setUserAccount(user.getUserAccount());
+        userDTO.setAvatarUrl(user.getAvatarUrl());
+        userDTO.setEmail(user.getEmail());
+        userDTO.setUserRole(user.getUserRole());
+        return userDTO;
+
+
+
+    }
+
+    @Override
+    public UserDTO findByUserName(String name) {
+        Optional<User> userOptional = userRepository.findByUserName(name);
+        System.out.println("11111111111111111333333333333333311111111 findByUserName" + name);
+        if (userOptional.isPresent()) {
+            System.out.println("22222222222222222221111111111111111111111111111111findByUserName" + name);
+            User user = userOptional.get();
+            UserDTO userDTO = new UserDTO();
+            System.out.println("user id ===== " + user.getId());
+            userDTO.setUserId(String.valueOf(user.getId()));
+            userDTO.setUserName(user.getUserName());
+            userDTO.setUserAccount(user.getUserAccount());
+            userDTO.setAvatarUrl(user.getAvatarUrl());
+            userDTO.setEmail(user.getEmail());
+            userDTO.setUserRole(user.getUserRole());
+
+            return userDTO;
+        }
+        return null;
+    }
+
+    @Override
+    public void save(User user) {
+        userRepository.save(user);
+    }
+
     @Override
     public List<String> getUserGroupName() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();

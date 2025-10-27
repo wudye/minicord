@@ -1,14 +1,19 @@
 package com.mwu.backend.controller;
 
+import com.mwu.backend.model.DTO.UserDTO;
 import com.mwu.backend.model.requests.LoginRequest;
 import com.mwu.backend.model.responses.LoginResponse;
 import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.service.UserService;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpSession;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/user")
@@ -74,4 +79,42 @@ public class UserController {
         return "Get all users success";
     }
 
+
+    @GetMapping("/oauthToken")
+    public ResponseEntity<LoginResponse> oauthToken(HttpServletRequest request) {
+        System.out.println("11111111111111111111111111111UserController.oauthToken");
+        HttpSession session = request.getSession();
+        if (session != null) {
+            String name = (String) session.getAttribute("account");
+            String accessToken = (String) session.getAttribute("accessToken");
+            String refreshToken = (String) session.getAttribute("refreshToken");
+            Map<String, String> tokenMap = new HashMap<>();
+            tokenMap.put("accessToken", accessToken);
+            tokenMap.put("refreshToken", refreshToken);
+            System.out.println("UserController.oauthToken" + tokenMap);
+
+            System.out.println("UserController.oauthToken name=" + name);
+            UserDTO userDTO = userService.findByUserName(name);
+
+            LoginResponse loginResponse = new LoginResponse();
+            loginResponse.setAccessToken(accessToken);
+            loginResponse.setRefreshToken(refreshToken);
+            loginResponse.setUserId(userDTO.getUserId());
+            loginResponse.setUserName(userDTO.getUserName());
+            loginResponse.setUserAccount(userDTO.getUserAccount());
+            loginResponse.setAvatarUrl(userDTO.getAvatarUrl());
+            loginResponse.setEmail(userDTO.getEmail());
+            return ResponseEntity.ok(loginResponse);
+
+
+        }
+        throw new IllegalStateException("No session found");
+
+    }
+
+
+    @GetMapping("/getCurrentUser")
+    public ResponseEntity<UserDTO> getCurrentUser() {
+        return ResponseEntity.ok(userService.getCurrentUser());
+    }
 }

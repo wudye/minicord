@@ -12,7 +12,11 @@ public final class SecurityConstant {
             "/v3/api-docs/**",
             "/swagger-ui.html",
             "/swagger-ui/**",
-            "/swagger-resources/**"
+            "/swagger-resources/**",
+            "/api/user/login/success",
+            "login/oauth2/code/**",
+            "/oauth2/authorization/**"  ,
+            "/api/user/getCurrentUser"
 
 
     };

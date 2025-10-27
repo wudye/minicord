@@ -3,6 +3,7 @@ import { Outlet, createBrowserRouter, RouterProvider } from "react-router-dom"
 import HomePage from "./page/HomePage"
 import LoginPage from "./page/LoginPage"
 import RegisterPage from "./page/RegisterPage"
+import LoginSuccessHandler from "./component/LoginSuccessHandler"
 
 const router = createBrowserRouter([
   {
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
       {
         path: "/login",
         element: <LoginPage />
+      },
+      {
+        path: "/login/success",
+        element: <LoginSuccessHandler />
       },
       {
         path: "/register",

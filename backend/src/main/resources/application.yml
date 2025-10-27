@@ -8,6 +8,18 @@ spring:
       enabled: true
       max-file-size: 50MB
       max-request-size: 50MB
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: your-google-client-id.apps.googleusercontent.com
+            client-secret: your-google-client-secret
+            redirect-uri: http://localhost:8090/login/oauth2/code/google
+            scope:
+              - email
+              - profile
+
 
 
 server:
