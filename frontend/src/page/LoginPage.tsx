@@ -57,6 +57,7 @@ const LoginPage:React.FC = () => {
 
             const res = await sentLoginRequest({userName, password});
 
+            console.log("Login successful", res.data);
 
             dispatch(login(res.data));
 

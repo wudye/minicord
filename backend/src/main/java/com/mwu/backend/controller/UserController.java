@@ -2,6 +2,7 @@ package com.mwu.backend.controller;
 
 import com.mwu.backend.model.DTO.UserDTO;
 import com.mwu.backend.model.requests.LoginRequest;
+import com.mwu.backend.model.requests.UpdateUser;
 import com.mwu.backend.model.responses.LoginResponse;
 import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.service.UserService;
@@ -54,12 +55,14 @@ public class UserController {
     // give the frontend pageable type info
     @GetMapping("")
     private String getUserProfile() {
-        System.out.println("UserController.getUserProfile");
+        System.out.println("UserController.getUserProfile111111111111111111111111111");
         return "User profile info";
     }
-    private String updateUser() {
-        System.out.println("UserController.updateUser");
-        return "User update success";
+    @PostMapping("/updateUserSave")
+    private ResponseEntity<?> updateUser(@RequestBody UpdateUser userDTO) {
+        System.out.println("UserController.updateUser2222222222222222222222222222");
+        userService.update(userDTO);
+        return ResponseEntity.ok("User update success");
     }
 
 
@@ -115,6 +118,17 @@ public class UserController {
 
     @GetMapping("/getCurrentUser")
     public ResponseEntity<UserDTO> getCurrentUser() {
+
+
         return ResponseEntity.ok(userService.getCurrentUser());
     }
+
+    @GetMapping("/getCurrentUser2")
+    public ResponseEntity<UserDTO> getCurrentUser2() {
+
+
+        System.out.println("0000000000000000000000000");
+        return ResponseEntity.ok(userService.getCurrentUser());
+    }
+
 }

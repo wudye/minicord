@@ -5,6 +5,7 @@ import com.mwu.backend.model.DTO.UserDTO;
 import com.mwu.backend.model.entity.Group;
 import com.mwu.backend.model.entity.User;
 import com.mwu.backend.model.requests.LoginRequest;
+import com.mwu.backend.model.requests.UpdateUser;
 import com.mwu.backend.model.responses.LoginResponse;
 import com.mwu.backend.model.responses.RegistUser;
 import com.mwu.backend.repository.UserRepository;
@@ -12,10 +13,8 @@ import com.mwu.backend.security.JwtUtils;
 import com.mwu.backend.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.AuthenticationManager;
-import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
-import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -89,13 +88,16 @@ public class UserServiceImpl implements UserService {
         String accessToken = jwtUtils.generateToken(userName, userGet.getUserRole());
         String refreshToken = jwtUtils.generateRefreshToken(userName, userGet.getUserRole());
 
-        authenticationManager.authenticate(
-                new UsernamePasswordAuthenticationToken(
-                        userName,
-                        password
-                )
+//        authenticationManager.authenticate(
+//                new UsernamePasswordAuthenticationToken(
+//                        userName,
+//                        password
+//                )
+//        );
+        Authentication authentication = authenticationManager.authenticate(
+                new UsernamePasswordAuthenticationToken(userName, password)
         );
-
+        SecurityContextHolder.getContext().setAuthentication(authentication);
 
 
 
@@ -143,8 +145,10 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public UserDTO getCurrentUser() {
+
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         String username = authentication.getName();
+        System.out.println("UserServiceImpl.getCurrentUser username: " + username);
         Optional<User> userOptional = userRepository.findByUserName(username);
         if (userOptional.isEmpty()) {
             throw new UserControllerException("User not found in UserServiceImpl getCurrentUser");
@@ -159,6 +163,7 @@ public class UserServiceImpl implements UserService {
         userDTO.setAvatarUrl(user.getAvatarUrl());
         userDTO.setEmail(user.getEmail());
         userDTO.setUserRole(user.getUserRole());
+        System.out.println("UserServiceImpl.getCurrentUser userDTO: " + userDTO.getAvatarUrl());
         return userDTO;
 
 
@@ -188,6 +193,24 @@ public class UserServiceImpl implements UserService {
 
     @Override
     public void save(User user) {
+        userRepository.save(user);
+    }
+
+    @Override
+    public void update(UpdateUser userDTO) {
+        if (userDTO == null) {
+            throw new UserControllerException("UpdateUser is null in UserServiceImpl update");
+        }
+        String userAccount = userDTO.getUserName();
+        String password = userDTO.getPassword();
+        String avatarUrl = userDTO.getAvatarUrl();
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        String currentUsername = authentication.getName();
+        Optional<User> userOptional = userRepository.findByUserName(currentUsername);
+        User user = userOptional.get();
+        if (userAccount != null && !userAccount.isEmpty()) user.setUserAccount(userAccount);
+        if (password != null && !password.isEmpty()) user.setPassword(passwordEncoder.encode(password));
+        if (avatarUrl != null && !avatarUrl.isEmpty()) user.setAvatarUrl(avatarUrl);
         userRepository.save(user);
     }
 

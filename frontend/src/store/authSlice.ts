@@ -25,6 +25,9 @@ const authSlice = createSlice({
         login: (state, action: PayloadAction<LoginResponse>) => {
             state.isLoggedIn = true;
     
+            localStorage.setItem('accessToken', action.payload.accessToken);
+            localStorage.setItem('refreshToken', action.payload.refreshToken);
+            localStorage.setItem('userRole', action.payload.userRole);           
             state.userResponse = action.payload;
         },
         logout: (state) => {
@@ -39,6 +42,9 @@ const authSlice = createSlice({
                 email: '',
                 userRole: '',
             } as LoginResponse;
+            localStorage.removeItem('accessToken');
+            localStorage.removeItem('refreshToken');
+            localStorage.removeItem('userRole');
         }
     }
 })

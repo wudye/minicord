@@ -11,3 +11,8 @@ export interface LoginResponse {
 
 }
  
+export interface UpdateProfile {
+    userName?: string;
+    avatarUrl?: string;
+    password?: string;
+}

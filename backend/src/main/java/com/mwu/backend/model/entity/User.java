@@ -28,7 +28,7 @@ public class User {
 
     private String password;
 
-    private String avatarUrl;
+    private String avatarUrl = "https://www.wisemoneythoughts.com/wp-content/uploads/2025/06/ai-generated-picture-of-a-tiger-walking-in-the-forest-photo.jpg";
     private String email;
 
     @Column(nullable = false)
