@@ -6,6 +6,7 @@ import RegisterPage from "./page/RegisterPage"
 import LoginSuccessHandler from "./component/LoginSuccessHandler"
 import Logout from "./component/Logout"
 import ProfilePage from "./page/ProfilePage"
+import ManagementPage from "./page/ManagementPage"
 
 const router = createBrowserRouter([
   {
@@ -40,6 +41,10 @@ const router = createBrowserRouter([
       {
         path: "/profile",
         element: <ProfilePage />
+      },
+      {
+        path:"/manager",
+        element: <ManagementPage />
       }
     ]
   }

@@ -93,7 +93,7 @@ public class GroupServiceImpl implements GroupService {
 
          */
 
-        Pageable pageable = PageRequest.of(pageNum - 1,  pageSize);
+        Pageable pageable = PageRequest.of(pageNum ,  pageSize);
         Page<Group> page = groupRepository.findAll(pageable);
         List<GroupDTO> groupDTOS = page.getContent().stream()
                 .map(GroupMapper::toDTO)

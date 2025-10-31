@@ -12,11 +12,10 @@ import { Link } from 'react-router'
 const HomePage = () => {
 
 
-  /* const accessToken = localStorage.getItem('accessToken');
+  const accessToken = localStorage.getItem('accessToken');
   const refreshToken = localStorage.getItem('refreshToken');
-  const userRole = localStorage.getItem('userRole'); */
-  const isLoggedIn = useSelector((state:any) => state.auth.isLoggedIn);
-  const userRole = useSelector((state:any) => state.auth.userResponse.userRole);  
+  const userRole = localStorage.getItem('userRole'); 
+  const isLoggedIn = useSelector((state:any) => state.auth.isLoggedIn) || accessToken;
 
   return (
     <Flex minH="100vh" direction="column">

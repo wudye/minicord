@@ -33,6 +33,7 @@ public class GroupController {
     @GetMapping("/get")
     public ResponseEntity<Page<GroupDTO>> adminGetOnePageGroups(@RequestParam(name = "pageNum") int pageNum,  @RequestParam(name = "pageSize") int pageSize) {
 
+        System.out.println("GroupController.adminGetOnePageGroups ==" + pageNum + " pageSize=" + pageSize);
         return ResponseEntity.ok(groupService.adminGetOnePageGroups(pageNum, pageSize));
     }
 
